@@ -1,0 +1,20 @@
+{
+  "name": "public_ink_api",
+  "version": "1.0.0",
+  "description": "this api is used for submarize the text in application.",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node src/server.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.29.1",
+    "axios": "^1.13.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  },
+  "keywords": []
+}
